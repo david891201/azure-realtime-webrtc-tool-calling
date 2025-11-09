@@ -1,0 +1,23 @@
+#buttonContainer {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+#logContainer {
+  font-family: monospace;
+  white-space: pre-wrap;
+}
+
+#modelResponseBox {
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-top: 20px;
+  width: 80%;
+  max-width: 600px;
+}
+
+#modelResponse {
+  white-space: pre-wrap;
+}

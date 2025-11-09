@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Azure OpenAI Realtime Session</title>
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+  <h1>Azure OpenAI Realtime Session</h1>
+  <p>WARNING: Don't hardcode your API key in production. Use a backend to generate the ephemeral key securely.</p>
+
+  <!-- Button container -->
+  <div id="buttonContainer">
+    <button id="startBtn" onclick="StartSession()">Start Session</button>
+    <button id="closeBtn" onclick="stopSession()" style="display: none;">Close Session</button>
+    <button id="muteBtn" onclick="toggleMic()" style="display: none;">Mute Mic</button>
+  </div>
+
+  <div id="logContainer"></div>
+
+  <!-- 模型回覆文字區塊 -->
+  <div id="modelResponseBox">
+    <strong>模型回應：</strong>
+    <p id="modelResponse"></p>
+  </div>
+
+  <!-- 引入 config 和 tool function 文件 -->
+  <script src="config.js"></script>
+  <script src="tools.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
