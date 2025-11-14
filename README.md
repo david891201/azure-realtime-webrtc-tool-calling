@@ -27,7 +27,7 @@ Python 3.10.2
 ### 事前準備
 1. 建立虛擬環境，並根據requirements.txt安裝相對應版本的套件
 2. 於 config.js 填入自己的 API_KEY 和 DEPLOYMENT
-3. 若想要測試自定義的 tool function，可於 tools.js 新增自己的 API endpoint 以及
+3. 若想要測試自定義的 tool function，可於 tools.js 新增自己的 API endpoint 以及 傳入的 body 格式
 
 ### 啟動前端頁面
 1. 使用 Python 啟動本地伺服器：
